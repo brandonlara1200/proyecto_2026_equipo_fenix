@@ -1,8 +1,16 @@
-git clone https://github.com/brandonlara1200/proyecto_2026_equipofenix.git
-cd proyecto_2026_equipofenix
-mkdir docs src
-echo "Carpeta de documentación" > docs/.gitkeep
-echo "Código fuente del proyecto" > src/.gitkeep
-git add .
-git commit -m "Estructura inicial del repositorio"
-git push
+# Proyecto2026 - Equipo Fénix
+
+## MiPyME
+**AnayPe** - Manufactura y venta de artículos de piel (huaraches, sombreros, rifleros, bolsas, cinturones y piel curtida). Entrevistado: Pedro Lara Mena (dueño).
+
+## Integrantes
+| Nombre | Matrícula | Rol |
+|---|---|---|
+| Brandon Lara Martínez | 10066826 | Product Owner |
+| Diego A. Sánchez Rodríguez | 10066833 | Scrum Master |
+| Alan Chirinos | 10050551 | Dev Team |
+| Rogelio Contreras | 10017633 | Dev Team |
+
+## Links
+- Trello: (pendiente, aquí va el link del tablero)
+- Acta de constitución: (pendiente, aquí va el link al acta en /docs/)

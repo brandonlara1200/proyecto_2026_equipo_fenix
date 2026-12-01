@@ -13,4 +13,4 @@
 
 ## Links
 - Trello: (https://trello.com/invite/b/6b0e5b9fd7a82f2d28736f36/ATTIdc355497da91d41d71fada8b7ed867feCABF345E/proyecto-2026-anaype)
-- Acta de constitución: (docs/Acta_constitucion_equipofenix.docx)
+- Acta de constitución (main): (docs/Acta_constitucion_equipofenix.docx)

@@ -8,7 +8,7 @@
 |---|---|---|
 | Brandon Lara Martínez | 10066826 | Product Owner |
 | Diego Alejandro Sánchez Rodríguez | 10066833 | Scrum Master |
-| Alan Chirinos | 10050551 | Dev Team |
+| Alan Israel Chirinos Ramírez | 10050551 | Dev Team |
 | Rogelio Contreras | 10017633 | Dev Team |
 
 ## Links
